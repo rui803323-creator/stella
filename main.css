@@ -230,3 +230,107 @@ footer{border-top:1px solid #c4a06d54;background:linear-gradient(116deg,#1c3251,
  .bio .positions{margin-bottom:18px;font-size:1.06rem}
  .intro .positions{line-height:1.5}
 }
+
+/* Keep daily blends in the same editorial sequence as the herbs and gifts. */
+.herbGuide{display:flex;align-items:center;justify-content:center;gap:1.2em;letter-spacing:.12em;color:#f7dfbd;font-size:clamp(1rem,1.21vw,1.16rem)}
+.herbGuide a{padding:8px 0;transition:color .2s}
+.herbGuide a:hover,.blendIndex:hover{color:white}
+.herbGuide i{width:5px;height:5px;transform:rotate(45deg);background:var(--tint);opacity:.72}
+#roots{scroll-margin-top:32px}
+#daily{scroll-margin-top:8px}
+.blendTabs{display:flex;align-items:center;gap:clamp(22px,3vw,50px);align-self:end}
+.blendTabs button{position:relative;min-height:46px;letter-spacing:.07em;font-weight:500;font-size:clamp(1.03rem,1.35vw,1.24rem);color:#cfdaeb;transition:color .25s}
+.blendTabs button:after{content:"";position:absolute;bottom:0;left:0;width:100%;height:2px;background:var(--glint);transform:scaleX(0);transition:transform .3s}
+.blendTabs button:hover,.blendTabs [aria-pressed=true]{color:#ffdb9e}
+.blendTabs [aria-pressed=true]:after{transform:scaleX(1)}
+.blendLayout{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:5%}
+.blendVisual{width:100%;position:relative;display:block;cursor:zoom-in;overflow:hidden;border-radius:12px;background:#101e35;border:1px solid #f1d09d73;aspect-ratio:1.5}
+.blendVisual img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .5s}
+.blendVisual:hover img{transform:scale(1.012)}
+.blendVisual span{width:42px;height:42px;display:grid;place-items:center;position:absolute;right:14px;top:14px;color:#ffdda6;border:1px solid #efcb9473;border-radius:50%;background:#101e35dc}
+.blendTools,.blendPage,.blendIndex,.blendPage button{display:flex;align-items:center}
+.blendTools{justify-content:space-between;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--border);color:#f3d29e}
+.blendIndex{gap:10px;min-height:44px;font-size:1rem;letter-spacing:.05em}
+.blendIndex svg{width:18px;height:18px}
+.blendPage{gap:12px;font:1rem/1.4 Georgia,serif;font-variant-numeric:tabular-nums}
+.blendPage button{justify-content:center;min-height:44px;width:44px;border-radius:50%;transition:background .25s}
+.blendPage button:hover{background:#f1d3a317}
+.blendPage button svg{width:22px;height:22px}
+.blendPage .forward{transform:rotate(180deg)}
+.blendPage output{min-width:62px;text-align:center;letter-spacing:.045em;color:#f8d8a6}
+.blendCopy h4{margin:clamp(16px,1.8vw,28px) 0 12px;line-height:1.48;font-size:clamp(1.45rem,2.1vw,2.15rem);font-family:var(--cn);font-weight:600;color:#fff5e5;letter-spacing:.035em}
+#herbs .blendCopy p{font-size:1rem;line-height:1.92;min-height:3.84em;max-width:34em;text-wrap:pretty}
+.blendSpecs{display:flex;align-items:flex-start;gap:0;margin:clamp(16px,1.7vw,28px) 0 0;color:#f8deb0}
+.blendSpecs div{padding:0 clamp(16px,2.2vw,36px);border-left:1px solid var(--border)}
+.blendSpecs div:first-child{padding-left:0;border:none}
+.blendSpecs div:last-child{padding-right:0}
+.blendSpecs dt{color:#bacbe0;font-size:.9rem;letter-spacing:.07em}
+.blendSpecs dd{margin:3px 0 0;font-size:1.05rem;white-space:nowrap;font-weight:500}
+#askBlend{margin-top:clamp(22px,2vw,34px)}
+#askBlend svg{width:17px;height:17px}
+#daily .caption{margin:24px auto 0}
+#blendMenu{width:min(92vw,680px);border:1px solid #f1d09d66;padding:40px;background:linear-gradient(158deg,#233d60,#11243f 70%);border-radius:16px;max-height:80vh;max-height:80svh;overflow:auto}
+#blendMenu .over{color:var(--tint);margin-bottom:12px}
+#blendMenu h3{color:#ffe2b9}
+#blendMenu .close{background:#142944;border:1px solid #c6a67b66;border-radius:50%}
+.flavors{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-top:20px}
+.flavors[hidden]{display:none}
+.flavors button{min-height:56px;text-align:left;border-top:1px solid #ffffff26;font-size:1rem;display:flex;gap:12px;align-items:center}
+.flavors button:before{content:"";display:block;width:7px;height:7px;flex:none;transform:rotate(45deg);border:1px solid #e3c3949c;margin-left:3px}
+.flavors button[aria-pressed=true],.flavors button:hover{color:#ffda9f}
+.flavors button[aria-pressed=true]:before{background:var(--tint)}
+#blendView{padding:0;max-width:95vw;width:fit-content;max-height:94svh;overflow:visible;border-radius:10px}
+#blendView img{display:block;width:auto;height:auto;max-width:94vw;max-height:85vh;max-height:85svh;border-radius:9px}
+#blendView .close{z-index:2;right:0;top:-14px;border:1px solid #efcb948c;border-radius:50%;background:#101e35e6;color:var(--tint)}
+#blendInCart{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 0;color:#ffdb9e;font-size:.95rem}
+#blendInCart[hidden]{display:none}
+#blendInCart button{color:#ffe2b9;text-decoration:underline;text-underline-offset:4px;min-height:40px}
+@media(max-width:1100px){
+ .blendLayout{grid-template-columns:1.08fr 1fr;gap:4%}
+ .blendSpecs div{padding:0 16px}.blendSpecs dd{font-size:1rem}
+ .blendTools{padding-bottom:6px}
+}
+@media(max-width:880px){
+ .blendLayout{grid-template-columns:1fr;gap:16px}
+ .blendTabs{gap:20px}
+ .blendInfo{width:100%}
+ .blendCopy h4{font-size:clamp(1.47rem,4.8vw,1.95rem)}
+ .blendVisual span{width:36px;height:36px;top:8px;right:8px}
+ #askBlend{width:100%;min-height:48px}
+ #herbs .blendCopy p{max-width:none;min-height:0}
+ .blendSpecs div{padding:0 clamp(16px,5vw,35px)}
+}
+@media(max-width:660px){
+ #daily .giftTop{display:block;margin-bottom:20px}
+ .blendTabs{justify-content:space-between;gap:8px;margin-top:14px;border-bottom:1px solid var(--border)}
+ .blendTabs button{min-width:15%;font-size:1rem}
+ .herbGuide{font-size:.98rem;gap:.85em;letter-spacing:.05em}
+ .blendTools{padding:0 0 6px}
+ .blendPage{gap:4px;margin-right:-8px}
+ .blendSpecs div{padding:0 4vw}
+ .blendSpecs dd{font-size:1rem}
+ #blendMenu{padding:28px 22px 16px}
+ .flavors{grid-template-columns:1fr;margin-top:18px}
+ .flavors button{min-height:50px}
+ #daily .caption{font-size:.79rem;margin-top:16px}
+ .blendIndex{gap:7px}
+}
+@media(max-width:370px){
+ .herbGuide{font-size:.93rem;gap:.65em;letter-spacing:0}
+ .blendSpecs div{padding:0 3.3vw}.blendSpecs dd{font-size:.94rem}
+ .blendPage{gap:0}.blendIndex{font-size:.94rem}
+}
+@media(max-width:660px){
+ #daily{padding-top:30px}
+ #daily .giftTop h3{margin-top:9px}
+ #daily .giftTop{margin-bottom:16px}
+ .blendTabs{margin-top:8px}
+ .blendLayout{gap:10px}
+ .blendCopy h4{margin:12px 0 6px}
+ #herbs .blendCopy p{line-height:1.78}
+ #askBlend{margin-top:18px}
+ #daily .caption{font-size:.8rem;line-height:1.7;text-wrap:balance}
+}
+
+dialog.legacyDialog:not([open]){display:none!important}
+dialog.legacyDialog[open]{position:fixed;top:0;left:0;right:0;bottom:0;display:block;z-index:200;height:fit-content;margin:auto;max-height:85vh;overflow-y:auto;box-shadow:0 0 0 100vmax #0d192cda}

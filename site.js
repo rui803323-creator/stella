@@ -1,4 +1,12 @@
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+if(typeof document.createElement('dialog').showModal!=='function'){
+ all('dialog').forEach(d=>{
+  d.classList.add('legacyDialog');
+  d.showModal=function(){this.setAttribute('open','');this.querySelector('.close').focus()};
+  d.close=function(){this.removeAttribute('open')};
+ });
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')all('dialog[open]').forEach(d=>d.close())});
+}
 const header=$('header'),menu=$('.menu'),home=$('#home'),card=$('#card'),work=$('#work');
 function setMenu(open){header.classList.toggle('open',open);menu.setAttribute('aria-expanded',open)}
 menu.onclick=()=>setMenu(!header.classList.contains('open'));
@@ -7,7 +15,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
 function scrollState(){
  header.classList.toggle('solid',scrollY>40);
  const current=all('main>section').filter(x=>x.getBoundingClientRect().top<innerHeight*.35).pop();
- all('nav a').forEach(a=>{let on=a.hash==='#'+current?.id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
+ all('nav a').forEach(a=>{let on=a.hash==='#'+(current&&current.id);a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
 }
 window.addEventListener('scroll',scrollState,{passive:true});scrollState();
 const clock=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',second:'2-digit'});
@@ -34,9 +42,9 @@ all('dialog').forEach(d=>{d.querySelector('.close').onclick=()=>d.close();d.oncl
 function contact(message){work.close();$('.guide').textContent=message;card.showModal();card.scrollTop=0}
 all('[data-contact]').forEach(b=>b.onclick=()=>contact(b.dataset.contact?'添加微信时，可以备注「'+b.dataset.contact+'」。':''));
 async function copy(value){
- try{await navigator.clipboard.writeText(value);return true}catch{
+ try{await navigator.clipboard.writeText(value);return true}catch(err){
  const field=document.createElement('textarea');field.value=value;field.style='position:fixed;top:0;left:0;opacity:0;pointer-events:none';(document.querySelector('dialog[open]')||document.body).append(field);field.select();
- let ok=false;try{ok=document.execCommand('copy')}catch{}field.remove();return ok
+ let ok=false;try{ok=document.execCommand('copy')}catch(err){}field.remove();return ok
  }}
 all('[data-copy]').forEach(b=>b.onclick=async()=>{$('.guide').textContent=await copy(b.dataset.copy)?'已复制到剪贴板':'请长按联系方式复制'});
 const canvas=$('canvas'),ctx=canvas.getContext('2d'),motion=$('.motion');
@@ -102,3 +110,60 @@ gifts.forEach((b,i)=>b.onclick=()=>{
 
 });
 $('.focusPic').onclick=()=>{const photo=zoomGift.querySelector('img');photo.src=imageBox.src;photo.alt=imageBox.alt;zoomGift.showModal()};
+
+// The four series share the photography, type and controls of the gift section.
+(()=>{
+ const types=all('.blendTabs button'),groups=all('#blendMenu .flavors');
+ const menu=$('#blendMenu'),image=$('#blendPhoto'),viewer=$('#blendView');
+ const selected=types.map(()=>0);
+ const imageSources=types.map(b=>b.dataset.photo||image.getAttribute('src'));
+ let series=0;
+ const format=n=>String(n).padStart(2,'0');
+ function fade(el){
+  if(!stopped&&el.animate)el.animate([{opacity:.42,transform:'translateY(4px)'},{opacity:1,transform:'translateY(0)'}],{duration:290,easing:'ease-out'});
+ }
+ function choose(i,position){
+  const group=groups[i],type=types[i],buttons=[...group.querySelectorAll('button')];
+  const which=(position+buttons.length)%buttons.length,item=buttons[which];
+  const newSeries=series!==i;
+  selected[i]=which;
+  series=i;
+  types.forEach((btn,k)=>btn.setAttribute('aria-pressed',i===k));
+  groups.forEach((g,k)=>g.hidden=i!==k);
+  buttons.forEach(b=>b.setAttribute('aria-pressed',b===item));
+  $('#blendNumber').textContent=format(which+1)+' / '+format(buttons.length);
+  $('#blendName').textContent=item.textContent;
+  $('#blendDesc').textContent=item.dataset.note;
+  $('#blendIndexText').textContent='全部'+type.textContent;
+  $('#blendMenuTitle').textContent=group.dataset.series;
+  if(newSeries){
+   image.src=imageSources[i];image.alt='陇山源 · '+group.dataset.series+'系列包装与搭配示意';
+   $('.blendVisual').setAttribute('aria-label','放大查看'+type.textContent+'系列包装');
+   const specs=$('#blendSpecs');specs.textContent='';
+   for(const [key,value] of JSON.parse(group.dataset.spec)){
+    const wrap=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');
+    dt.textContent=key;dd.textContent=value;wrap.append(dt,dd);specs.append(wrap);
+   }
+   if($('#askBlend'))$('#askBlend span').textContent='咨询这款'+type.textContent;
+   fade(image);
+  }
+  fade($('.blendCopy'));
+ }
+ types.forEach((b,i)=>b.onclick=()=>{if(series!==i)choose(i,selected[i])});
+ groups.forEach((g,i)=>[...g.querySelectorAll('button')].forEach((b,j)=>{
+  b.onclick=()=>{choose(i,j);menu.close()};
+ }));
+ $('.blendIndex').onclick=()=>{
+  menu.showModal();
+  const active=groups[series].querySelector('[aria-pressed=true]');
+  active.focus({preventScroll:true});menu.scrollTop=0;
+  if(active.getBoundingClientRect().bottom>menu.getBoundingClientRect().bottom)active.scrollIntoView({block:'nearest'});
+ };
+ $('#blendPrev').onclick=()=>choose(series,selected[series]-1);
+ $('#blendNext').onclick=()=>choose(series,selected[series]+1);
+ $('.blendVisual').onclick=()=>{
+  const large=viewer.querySelector('img');
+  large.src=image.src;large.alt=image.alt;viewer.showModal();
+ };
+
+})();

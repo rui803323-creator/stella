@@ -10,7 +10,343 @@
 <meta property="og:description" content="数绘星云企业 AI 咨询顾问、陇山源总经理。专注企业 AI 落地与甘肃中药材产地直采。">
 <meta property="og:image" content="https://rui803323-creator.github.io/stella/media/portrait.webp">
 <link rel="icon" href="media/star.svg"><link rel="preload" href="media/portrait.webp" as="image">
-<link rel="stylesheet" href="main.css?v=roles1"><script defer src="site.js?v=navy4"></script>
+<style>@font-face{font-family:Signature;src:url(media/script.ttf);font-display:swap}
+@font-face{font-family:Title;src:url(media/serif.ttf);font-weight:600;font-display:swap}
+:root{--night:#101e35;--tint:#f3ce97;--border:#ffffff26;--muted:#c2cede;--ink:#172a46;--cn:"Songti SC","Source Han Serif SC","STSong","SimSun",serif}
+*{box-sizing:border-box}body,h1,h2,h3,p,figure{margin:0}html{scroll-behavior:smooth;scroll-padding-top:72px}body{background:var(--night);color:#fff;font:16px/1.65 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased}::selection{background:#8e6a3e;color:white}
+button,a,summary{cursor:pointer;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+button,textarea{font:inherit;color:inherit}button{background:none;padding:0;border:0}button,a{touch-action:manipulation}
+:focus-visible{outline:3px solid #f3cd92;outline-offset:4px}svg{fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;width:1.3em;height:1.3em;flex:none}.svgdefs{position:absolute;height:0;width:0}
+.wrap{width:min(82%,1240px);margin:auto}.pad{padding:clamp(86px,9vw,152px) 0}
+header{position:fixed;top:0;width:100%;z-index:10;transition:.4s}
+.bar,.brand,.connect,.menu,nav,.actions,.btn,.edge,.scroll,.local,.motion,.over,.base,.info,summary,.greet,.role{display:flex;align-items:center}
+.bar,.edge{width:min(89%,1500px);margin:auto;justify-content:space-between}
+.bar{height:94px;transition:.35s}header.solid,header.open{background:#0b172ded;backdrop-filter:blur(22px);box-shadow:0 1px 0 #ffffff10}header.solid .bar{height:72px}
+.brand{font:normal 1.85rem/1 Georgia,"Times New Roman",serif;letter-spacing:-.055em;gap:10px;white-space:nowrap}
+.brand svg{width:35px;height:35px;color:var(--tint);transition:transform .65s}.brand:hover svg{transform:rotate(90deg)}
+nav{gap:clamp(26px,3.6vw,68px);position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap}
+nav a{position:relative;padding:12px 0;color:#e6eefb;font-size:.96rem;transition:.3s}
+nav a:after{content:"";position:absolute;bottom:3px;left:50%;width:0;height:2px;background:var(--tint);transition:.35s;border-radius:2px;transform:translateX(-50%)}nav a.active:after,nav a:hover:after{width:22px}nav a.active,nav a:hover{color:#fff}
+.menu{display:none}.connect{font-size:.95rem;gap:9px;border:1px solid #ffffff72;padding:9px 21px;border-radius:50px;background:#ffffff09;transition:.32s}
+.connect:hover,.glass:hover{background:#ffffff23;border-color:#ffffffae}
+#home{height:100svh;min-height:700px;max-height:1120px;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;background:#101e35}
+.scene,.scene:after,canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.scene{z-index:-2;background:radial-gradient(ellipse at 82% 35%,#304665,transparent 58%);animation:breathe 1.65s ease-out both}
+.scene img{position:absolute;width:100%;height:100%;top:0;object-fit:cover;object-position:72% top;mask-image:linear-gradient(180deg,transparent,#000 3%);transform-origin:74% top}
+.scene:after{content:"";background:linear-gradient(0deg,#101e35 0%,#101e359c 6%,transparent 26%),linear-gradient(90deg,#101e3585,#101e352b 40%,transparent 68%),linear-gradient(#0c162a77,transparent 24%)}
+canvas{z-index:-1}.intro{margin-top:0;margin-bottom:0;padding-top:1.5vh;pointer-events:none}.intro a{pointer-events:auto}
+.greet,.over{font-size:.86rem;color:var(--tint);letter-spacing:.2em;gap:15px;font-weight:500}
+.greet{font-size:1.18rem;letter-spacing:.17em;color:#f3d6a3}
+.greet:before,.over:before{content:"";width:42px;height:1px;background:currentColor}
+h1{font:600 clamp(86px,8.1vw,136px)/1.18 Title,var(--cn);margin:16px 0 28px -.05em;letter-spacing:.015em;display:flex;align-items:center;gap:.21em;width:fit-content}
+h1 span{font:normal .93em/1 Signature,cursive;display:inline-block;letter-spacing:-.025em;color:#f8ce95;transform:rotate(-9deg) translateY(.12em);text-shadow:0 0 35px #f9cf8a45}
+.role{font-size:clamp(1.22rem,1.65vw,1.8rem);letter-spacing:.05em;font-weight:500;gap:.85em}
+.role em{display:block;height:.92em;width:1px;background:#f8e2ba80}
+.intro p{margin-top:20px;font-size:clamp(1rem,1.18vw,1.25rem);line-height:1.95;color:#e7edf5;letter-spacing:.035em;text-shadow:0 1px 7px #0c162a}
+.actions{gap:16px;flex-wrap:wrap}.intro .actions{margin-top:36px}
+.btn{position:relative;overflow:hidden;gap:10px;padding:0 28px;justify-content:center;min-height:54px;border-radius:50px;font-weight:500;letter-spacing:.02em;transition:.35s;border:1px solid transparent;white-space:nowrap}
+.btn:after{content:"";position:absolute;width:36%;height:200%;left:-60%;top:-50%;background:linear-gradient(90deg,transparent,#fff4,transparent);transform:skew(-25deg);transition:left .7s}.btn:hover:after{left:130%}
+.btn:hover{transform:translateY(-3px)}.btn:active{transform:scale(.97)}
+.primary{color:#101e35;background:linear-gradient(108deg,#ffe6ba,#d99f5b);box-shadow:0 5px 32px #b68b4f38}.glass{background:#17284463;backdrop-filter:blur(12px);border-color:#ffffff66}
+.edge{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);font-size:.85rem;letter-spacing:.08em;color:#e5eaf0}
+.scroll{gap:12px}.scroll i{display:block;width:18px;height:28px;border:1.4px solid;border-radius:12px}.scroll i:after{content:"";display:block;width:2px;height:6px;background:white;border-radius:2px;margin:5px auto;animation:down 2s infinite}
+.local{gap:8px}.local svg{width:16px}.local time{font:normal .88rem ui-monospace,Menlo,monospace;letter-spacing:.04em;margin-left:4px}
+.motion{gap:3px;margin-left:14px;justify-content:center;width:42px;height:42px;border:1px solid #fff4;border-radius:50%}
+.motion b{width:2px;height:15px;border-radius:3px;background:#f3ce97;animation:equal 1s ease-in-out infinite alternate}.motion b:nth-child(2){animation-delay:-.6s}.motion b:nth-child(3){animation-delay:-.3s}.motion b:nth-child(4){animation-delay:-.8s}.motion b:nth-child(5){animation-delay:-.1s}
+@keyframes equal{0%{transform:scaleY(.3)}100%{transform:scaleY(1.18)}}@keyframes down{80%,100%{transform:translateY(10px);opacity:0}}
+@keyframes breathe{from{transform:scale(1.045);opacity:.2}to{transform:scale(1);opacity:1}}
+@keyframes appear{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.intro>*{animation:appear .86s cubic-bezier(.15,.7,.24,1) both}.intro h1{animation-delay:.08s}.intro .role{animation-delay:.17s}.intro p{animation-delay:.25s}.intro .actions{animation-delay:.33s}
+.over{text-transform:uppercase;letter-spacing:.18em;font-family:"Avenir Next",sans-serif;font-size:.81rem}
+h2,h3{font-weight:560;line-height:1.28;letter-spacing:.01em}h2{font-size:clamp(2.25rem,3.5vw,4rem);margin:22px 0 28px}h3{font-size:clamp(1.7rem,2.55vw,2.8rem)}
+p{color:var(--muted);line-height:1.95}.bio,.demo,.services,.purchase,.end{display:grid;grid-template-columns:.83fr 1.17fr;gap:9%;align-items:center}
+#about{background:linear-gradient(180deg,#101e35,#1a2d49)}.bio figure{position:relative}.bio img{display:block;border-radius:49% 49% 8px 8px;width:100%;height:auto}
+.bio figcaption{font:normal clamp(3rem,6.3vw,6.5rem)/1 Signature,cursive;position:absolute;bottom:0;right:-7%;transform:rotate(-9deg);text-shadow:0 2px 16px #391b12a3}
+.bio p+p{margin-top:16px}.metrics{display:flex;gap:18%;margin-top:32px;border-top:1px solid var(--border);padding-top:20px;color:#f1eee8;font-size:.95rem}
+.metrics strong{display:block;font:normal clamp(2.6rem,4vw,4rem) Georgia,serif;color:var(--tint);line-height:1.18}
+.metrics small{font-size:.45em}.source,.demo small,.caption{font-size:.81rem;line-height:1.8;color:#b2c1d6}.source{margin-top:18px}
+#projects{background:radial-gradient(ellipse at top,#1e3355,transparent 57%)}.sub{max-width:670px;font-size:1.08rem}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:48px 0 10%}
+.projects button{position:relative;isolation:isolate;aspect-ratio: .92;text-align:left;overflow:hidden;border-radius:18px;padding:8%;display:flex;flex-direction:column;align-items:flex-start;justify-content:end;background:#152a43}
+.photo,.projects button:after{position:absolute;inset:0;z-index:-2;transition:transform .9s cubic-bezier(.21,.7,.15,1);width:100%;height:100%;object-fit:cover}
+.projects button:nth-child(2) .photo{background-position-x:50%}.projects button:nth-child(3) .photo{background-position-x:100%}
+.projects button:after{content:"";background:linear-gradient(0deg,#051328fa,#081627a3 26%,transparent 69%);z-index:-1}
+.projects strong{font-size:clamp(1.3rem,2vw,2.05rem);font-weight:500;margin-bottom:6px}.projects button span:not(.photo){color:#eeedf6}
+.projects i{position:absolute;top:22px;right:22px;border-radius:50%;width:44px;height:44px;display:grid;place-items:center;backdrop-filter:blur(16px);background:#101e353d;border:1px solid #fff8;transition:.5s}
+.projects button:hover i{background:white;color:#112039;transform:rotate(90deg)}.projects button:hover .photo{transform:scale(1.08)}
+.services{align-items:start}.services h3{margin:18px 0}.services .btn{margin-top:32px}
+details{border-top:1px solid var(--border)}details:last-child{border-bottom:1px solid var(--border)}summary{list-style:none;padding:23px 0;font-size:1.27rem;justify-content:space-between}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--tint);font:normal 1.6rem/1 sans-serif}details[open] summary:after{content:"−"}details p{padding-bottom:24px}summary:hover{color:var(--tint)}
+.demo{margin-top:0%;padding:5%;gap:6%;background:radial-gradient(ellipse at 3% 105%,#44689385,transparent 70%),#1d3353;border:1px solid #ffffff20;border-radius:24px}
+.demo h3{margin:24px 0}.demo p{color:#d7e4f5}.demo small{display:block;margin-top:20px;color:#c4cedd}
+.receipt{padding:7%;border-radius:14px;background:#f9f5eb;color:#152540}.options,.choices{display:flex;gap:8px;flex-wrap:wrap}
+.options button,.choices button{font-size:.9rem;padding:8px 14px;border-radius:30px;transition:.3s;border:1px solid #15254030}
+.options button[aria-pressed=true]{background:#162b49;color:white}
+#ledger{padding-top:20px;scroll-margin:220px}#ledger div{display:flex;justify-content:space-between;margin-bottom:8px}#ledger b{font-weight:550}
+#ledger .diff{border-top:1px dashed #98a6bc;align-items:center;margin-top:20px;padding-top:16px;color:#7e5428}#ledger strong{font-size:1.8rem;font-weight:580}#ledger p{font-size:.93rem;line-height:1.65;color:#455575;min-height:3.3em}
+#herbs{background:#f9f5e9;color:var(--ink)}.herbtitle{text-align:center}.herbtitle .over{justify-content:center;color:#876934}.herbtitle .over:after{content:"";width:42px;height:1px;background:currentColor}.herbtitle h2{display:flex;align-items:center;justify-content:center;font:600 clamp(4rem,6vw,7rem)/1.3 Title,var(--cn);letter-spacing:.06em;margin:18px 0 8px}
+.herbtitle h2 span{font-size:.25em;writing-mode:vertical-rl;color:white;background:#ab773f;padding:8px 4px;letter-spacing:.12em;border-radius:4px;margin-left:12px;box-shadow:0 0 0 2px #f9f5e9,0 0 0 3px #ab773f}
+#herbs p{color:#435571}.herbtitle p{letter-spacing:.24em;font-size:1.18rem}.herbpick{display:flex;margin-top:40px}
+.herbpick div{flex:1;font:600 clamp(1.3rem,2vw,2.05rem)/1.6 var(--cn);position:relative;transition:.3s;padding-bottom:12px}
+.herbpick div:hover i{transform:translateY(-8px)}.herbpick div:after{content:"";position:absolute;bottom:0;left:50%;width:0;height:2px;background:#aa723a;transition:.4s;transform:translateX(-50%)}.herbpick div[aria-pressed=true]{color:#aa723a}.herbpick div[aria-pressed=true]:after{width:36%}
+.caption{text-align:center;margin:26px 0 52px}.purchase{border-top:1px solid #172a4642;padding-top:50px;grid-template-columns:1fr 1fr;align-items:start;gap:6%}.purchase h3{font-family:var(--cn);font-weight:600}
+.choices{margin:26px 0 18px}.choices button[aria-pressed=true],.green{background:var(--ink);color:#fff}.choices button:hover{border-color:var(--ink)}
+textarea{resize:vertical;width:100%;padding:16px;margin:10px 0 14px;background:#fff9;border:1px solid #172a4640;border-radius:10px;line-height:1.7;display:block;min-height:115px}
+.plain{border-bottom:1px solid;padding:5px 0}.purchase .actions{gap:24px}
+footer{background:radial-gradient(ellipse at 32% 158%,#39587d,#192c49 56%,#101e35)}.end{grid-template-columns:1fr auto;padding:9% 0}.end .actions{margin-top:32px}.details a{font:normal clamp(1.36rem,2.15vw,2.12rem)/1.6 Georgia,serif;display:block}.details a:hover,.base a:hover{color:var(--tint)}.details p{margin-top:20px;font-size:.92rem}
+.base{border-top:1px solid var(--border);justify-content:space-between;gap:18px;font-size:.81rem;color:#b7c7de;flex-wrap:wrap;padding:28px 0}
+dialog{width:min(92%,440px);padding:42px 32px 30px;background:#172943;color:white;border:1px solid #ffffff24;border-radius:24px;max-height:90svh;overscroll-behavior:contain}
+dialog[open]{animation:appear .3s both}dialog::backdrop{background:#070d1bbb;backdrop-filter:blur(12px)}body:has(dialog[open]){overflow:hidden}
+dialog h3{font-size:1.7rem}.close{position:absolute;right:12px;top:12px;width:42px;height:42px;transform:rotate(45deg);display:grid;place-items:center}.close svg{width:26px;height:26px}
+#card{text-align:center}#card img{border-radius:8px;margin:22px auto 12px;display:block;max-width:90%;height:auto}#card p{font-size:.9rem;margin-bottom:12px}.guide:not(:empty){color:var(--tint);padding-top:12px}
+.info{justify-content:space-between;padding:6px 0;border-top:1px solid var(--border)}.info button{display:grid;place-items:center;width:42px;height:42px;color:var(--tint)}#card .btn{margin-top:14px}
+#work{width:min(92%,620px);padding:44px}#work h3{margin:18px 0}#work b{font-weight:500;color:#fbe0b8}#work p{margin-bottom:16px;line-height:1.8}#work .actions{margin-top:25px}
+.reveal.wait{opacity:0;transform:translateY(30px)}.reveal{transition:opacity .85s,transform .85s cubic-bezier(.2,.7,.15,1)}
+body.still *{animation:none!important;transition:none!important}.still .motion b{height:3px}.still .reveal{opacity:1;transform:none}
+@media(min-aspect-ratio:17/10) and (min-width:1000px){.scene img{height:100%;object-fit:fill;top:0%}.intro{padding-top:3vh}h1{font-size:min(7.5vw,14vh)}}
+@media(max-width:1050px){
+.wrap{width:87%}.bar,.edge{width:90%}.bar{height:78px}nav{gap:24px}.brand{font-size:1.6rem}.brand svg{width:30px}
+.bio{gap:6%}.demo,.services,.purchase{gap:5%}.projects{gap:16px}.projects button span:not(.photo){font-size:.9rem}.demo{grid-template-columns:.75fr 1.25fr;padding:4%}.receipt{padding:6%}.options button{padding:8px 10px}
+.scene img{object-position:66% top;max-height:78vw;top:auto;bottom:0;mask-image:linear-gradient(180deg,transparent,#000 3%)}.role{font-size:1.18rem}.intro .btn{padding:0 22px}.end{gap:4%}.scene:after{background:linear-gradient(0deg,#101e35,transparent 22%),linear-gradient(90deg,#101e35ac,#101e354d 42%,transparent 75%)}
+}
+@media(max-width:850px){
+nav{display:none}header.open nav{display:flex;position:absolute;top:100%;background:#101e35fc;width:100%;flex-direction:column;gap:8px;padding:16px 0 32px;border-bottom:1px solid var(--border)}.menu{display:flex;flex-direction:column;justify-content:center;width:42px;height:44px;gap:6px;margin:0 -9px 0 10px}.menu i{display:block;height:1.5px;width:21px;background:#fff;transition:.3s}header.open i:first-child{transform:translateY(3.75px) rotate(45deg)}header.open i:last-child{transform:translateY(-3.75px) rotate(-45deg)}.connect{margin-left:auto}
+.bio,.services,.demo,.purchase,.end{grid-template-columns:1fr;gap:44px}.bio figure{width:min(75%,400px);margin:auto}.bio{display:flex;flex-direction:column-reverse}.projects{margin:36px 0 84px}.projects button{aspect-ratio:.69}.projects i{width:35px;height:35px;top:14px;right:14px}.projects button span:not(.photo){font-size:.83rem}
+.demo{padding:7%;margin-top:70px}.demo h3 br{display:none}.end{padding:80px 0 54px}.scene img{max-height:90vw;object-position:62% top}.intro{padding:0 0 10%}.intro p{font-size:.95rem}h1{font-size:9vw}.role{font-size:1.13rem}.intro .actions{gap:10px}.intro .btn{padding:0 16px;font-size:.95rem}
+}
+@media(max-width:720px){
+.bar,.edge,.wrap{width:88%}.bar,header.solid .bar{height:68px}.brand{font-size:1.45rem;gap:6px}.brand svg{width:27px;height:27px}.connect{font-size:.86rem;gap:6px;padding:6px 14px}
+#home{min-height:740px;max-height:1020px;height:100svh;align-items:end}
+.scene img{max-height:none;top:34px;height:64%;width:100%;object-position:82% top;mask-image:linear-gradient(transparent,#000 5%,#000 60%,transparent 100%)}
+.scene:after{background:linear-gradient(0deg,#101e35 0%,#101e35e0 31%,#101e3545 54%,transparent 66%),linear-gradient(90deg,#101e3570 0%,transparent 55%)}.scene{background:radial-gradient(ellipse at 75% 26%,#2d4364,transparent 65%),#101e35}
+.intro{padding:0 0 max(116px,14svh)}.greet{font-size:.94rem;gap:10px}.greet:before{width:30px}h1{font-size:clamp(3.55rem,15.1vw,5.6rem);margin:8px 0 17px;gap:.23em}h1 span{font-size:1.02em}
+.role{font-size:clamp(.98rem,4.1vw,1.32rem);gap:.6em;letter-spacing:.015em}.intro p{margin-top:12px;font-size:clamp(.9rem,3.7vw,1rem);line-height:1.85;letter-spacing:0}
+.intro .actions{margin-top:24px;gap:12px;flex-wrap:nowrap}.intro .btn{min-height:48px;flex:1;padding:0 8px;gap:8px;font-size:.94rem}
+.edge{bottom:calc(14px + env(safe-area-inset-bottom));font-size:.77rem}.local{gap:4px}.local time{font-size:.78rem}.motion{width:36px;height:36px;margin-left:8px}.scroll{gap:7px}.scroll i{width:16px;height:25px}
+.pad{padding:76px 0}.over{font-size:.75rem}.over:before{width:30px}h2{font-size:clamp(1.86rem,7vw,2.5rem);margin:18px 0 20px}.sub{font-size:1rem}
+.projects{grid-template-columns:1fr;gap:16px;margin-bottom:70px}.projects button{aspect-ratio:1.47;padding:7%}.projects i{width:42px;height:42px;top:20px;right:20px}.projects strong{font-size:1.6rem}.projects button span:not(.photo){font-size:.94rem}.projects .photo{background-position-y:44%}
+summary{font-size:1.12rem}.demo{gap:26px;padding:28px 16px 16px}.demo>div:first-child{padding:0 8px}.demo h3{margin:18px 0 12px}.demo small{margin-top:8px}.receipt{padding:16px}.options{gap:5px}.options button{font-size:.82rem;padding:7px 6px;flex:auto}
+.herbpick{display:grid;grid-template-columns:1fr 1fr;row-gap:16px;margin-top:24px}.herbpick i{aspect-ratio:.98}.caption{font-size:.75rem;margin-bottom:32px}.purchase{padding-top:34px;gap:24px}.choices{display:grid;grid-template-columns:1fr 1fr;margin-top:18px}.choices button{font-size:1rem}
+.btn{padding:0 20px;min-height:50px}.actions{gap:12px}.base{gap:12px}.base span:nth-child(2){order:3;width:100%}
+#work,#card{padding:44px 22px 26px}#work h3,#card h3{font-size:1.46rem}
+}
+@media(max-width:370px){.wrap,.bar,.edge{width:90%}.role{font-size:.9rem}.intro p{font-size:.81rem}.intro .btn{font-size:.86rem}.btn{padding:0 14px}.actions{gap:8px}.options button{font-size:.76rem;padding:7px 3px}#ledger{font-size:.9rem}.demo{padding:24px 10px 10px}.receipt{padding:12px}.info{font-size:.92rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.01ms!important;transition-duration:.01ms!important;animation-iteration-count:1!important}}
+@media (min-width:721px) and (max-width:1050px) and (max-aspect-ratio: 11/10){
+ .scene img{max-height:107vw;object-position:69% top}
+ .scene{background:radial-gradient(ellipse at 80% 88%,#21385a,transparent 61%),#101e35}
+ .intro{padding-bottom:5%}
+}
+@media (min-aspect-ratio:19/10) and (min-width:1100px){
+ .scene img{object-fit:cover;height:100%;top:0%}
+ #home{min-height:max(740px,48vw)}
+}
+@media(max-width:720px){.demo{scroll-margin-top:12px}}
+#case{border-left:2px solid #edc79b;padding:6px 15px;background:#ffffff09}#case p{font-size:.92rem;margin:3px 0}
+:root{--glint:linear-gradient(112deg,#ffe6b9 0%,#f2c58a 41%,#f9dba8 68%,#e6b277 98%);--border:#b8cce03d}
+body{color:#f6f3ed}
+.brand svg,.greet,.brand:hover,nav a.active{color:var(--tint)}
+.brand{letter-spacing:-.045em}
+.connect{color:#ffdfaa;border-color:#f3cf9991;background:#12203b8c;backdrop-filter:blur(12px)}
+h1 span,.proof strong,.herbtitle h2,.metrics strong{background:var(--glint);color:transparent;background-clip:text;-webkit-background-clip:text}
+h1 span{padding:0 .15em .1em;margin:0 -.15em -.1em}
+h2,h3{font-family:var(--cn);font-weight:650;text-wrap:balance}
+.scene img{mask-image:none}.scene{background:#101e35}
+.scene:after{background:linear-gradient(0deg,#101e35 0%,#0e1c3599 12%,transparent 34%,transparent 77%,#0a152cc4 100%),linear-gradient(90deg,#0d1b35c7 2%,#14274680 35%,#1524400b 70%)}
+.intro .role em{background:#e7bd86a6}.primary,.green{background:var(--glint);border-color:#efd6ae;color:#142038;box-shadow:0 6px 24px #070f2440}.glass{border-color:#dec29a8a;background:#10213b88}
+#about{background:linear-gradient(#101e35,#1c3251)}.bio img{border-radius:12px;border:1px solid #f7dbaf61}.bio figcaption{color:#ffe6bb;right:-3%;bottom:5%}
+#projects{background:linear-gradient(165deg,#101e35 5%,#182b47 60%,#0e1b32)}
+.projects{margin-bottom:36px;gap:20px}
+.projects button{border:1px solid #eecfa24f;border-radius:12px}.projects button:hover{border-color:#ffcf85}.projects button span:not(.photo){font-size:.95rem;line-height:1.5}
+.projects i{color:#fce2bd;border-color:#fce2bd70}
+.projects button:hover i{background:#f6d49f}.projects button[data-job="1"] .photo{object-position:50% 70%}
+.projects button .photo{filter:saturate(.8)}.projects button:hover .photo{filter:saturate(1)}
+.sub{max-width:780px}.other{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:9%}.other .btn{flex:none}
+.proof{border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:6% 0;margin-bottom:9%}
+.proof h3{margin-top:18px}.proofRow{display:grid;grid-template-columns:1fr 1fr;gap:9%;margin:26px 0}.proofRow strong{font:normal clamp(3.2rem,5.3vw,6rem)/1.16 Georgia,serif;letter-spacing:-.04em}.proofRow small{font:normal .52em var(--cn)}h4{font-size:1.26rem;font-weight:500;margin:14px 0 8px}
+.demo{border:1px solid #f1c38454;background:linear-gradient(125deg,#263e63,#172640);border-radius:16px}
+.receipt{background:#f7f5f0}.options button[aria-pressed=true]{color:#ffe1b0}.services summary:hover{color:#f8d69c}
+#herbs{position:relative;background:radial-gradient(ellipse at 50% 8%,#314b71 0%,transparent 60%),#152640;color:#f9eddb;border-top:1px solid #f2d3a047}
+.herbtitle .over{color:#efcc99}.herbtitle h2 span{background:transparent;color:#ffdb9f;box-shadow:0 0 0 1px #f4d6a1,0 0 0 3px #233a5a,0 0 0 4px #eabb73}
+#herbs p{color:#d6e1ee}#herbs .herbtitle p{color:#f7dfbd}#herbs .caption{color:#b7c7dc}
+.herbpick{gap:18px;margin-top:46px}.herbpick i{display:block;aspect-ratio:1;width:100%;border-radius:8px;transition:.4s;background:url(media/botanical.webp) 0% 0% /202% 202% no-repeat;margin-bottom:20px;box-shadow:0 8px 28px #070e1b3d;outline:1px solid #edca903b;outline-offset:-1px}
+.herbpick div:nth-child(2) i{background-position:100% 0}.herbpick div:nth-child(3) i{background-position:0 100%}.herbpick div:nth-child(4) i{background-position:100% 100%}
+.herbpick div{color:#f8efdf}.herbpick div[aria-pressed=true]{color:#ffda9f}.herbpick div[aria-pressed=true] i{outline:2px solid var(--tint);outline-offset:4px}.herbpick div:after{background:var(--tint)}
+.purchase{border-color:#e4c39166}.purchase h3{color:#ffdda5}.choices button{border-color:#e5cc9f75}.choices button:hover{border-color:#f3d4a3}.choices button[aria-pressed=true]{background:#eac696;color:#12203a}
+textarea{background:#0e1a2e96;border-color:#d4b78b6e;color:#fbf7ee}.plain{color:var(--tint)}.purchase label{color:var(--tint)}
+footer{border-top:1px solid #c4a06d54;background:linear-gradient(116deg,#1c3251,#0a162a)}
+#work b{color:#f8daac}#work .steps p{color:#d6ddea}#work .steps p:last-child{margin-bottom:0}#case{margin-top:16px}
+@media(max-width:1050px){.projects{gap:14px}.projects button{aspect-ratio:.8;padding:7%}.projects button span:not(.photo){font-size:.86rem}.scene img{mask-image:linear-gradient(transparent,#000 8%)}}
+@media(max-width:850px){.projects{grid-template-columns:repeat(2,1fr)}.projects button{aspect-ratio:.98}.other{align-items:start;flex-direction:column}.projects button span:not(.photo){font-size:.94rem}}
+@media(max-width:720px){
+ .scene:after{background:linear-gradient(0deg,#101e35 0%,#101e35de 34%,#101e3528 54%,transparent 65%,#0d192c55 90%,#101e35 100%),linear-gradient(90deg,#0b152a77,transparent 62%)}.scene img{object-position:81% top;mask-image:linear-gradient(transparent,#000 10%,#000 63%,transparent)}
+ .intro .btn{font-size:.91rem;padding:0 6px;gap:6px}.intro .actions{gap:10px}
+ .herbpick{gap:24px 16px}.herbpick i{margin-bottom:14px}.other{margin-bottom:60px}
+ .projects{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px;margin-top:32px}
+ .projects button{aspect-ratio:.72;min-height:206px;padding:14px 11px;text-wrap:balance}.projects button i{top:12px;right:12px;width:30px;height:30px}.projects strong{font-size:1.06rem;line-height:1.42;margin-bottom:7px}
+ .projects button span:not(.photo){font-size:.85rem;line-height:1.5;min-height:3em}.projects button:after{background:linear-gradient(0deg,#051328fa,#081627b8 38%,transparent 77%)}
+ .proof{padding:46px 0;margin-bottom:60px}.proofRow{grid-template-columns:1fr;gap:28px}.proofRow strong{font-size:3.25rem}
+ h4{margin-top:8px}#projects h2{max-width:11em;line-height:1.38}#herbs .herbtitle p{font-size:1.05rem}
+}
+@media(max-width:370px){.intro .btn{font-size:.84rem}.projects strong{font-size:.98rem}.projects button{padding:12px 9px}}
+@media(max-width:345px){.projects{grid-template-columns:1fr}.projects button{aspect-ratio:1.35;padding:18px}.projects strong{font-size:1.25rem}.projects button span:not(.photo){min-height:0}}
+
+.herbpick div{text-align:center}.projects{margin-bottom:9%}.caption{margin-bottom:0}
+.gift{margin-top:54px;border-top:1px solid var(--border);padding-top:60px;scroll-margin-top:16px}
+.giftTop{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:32px;gap:18px}.giftTop h3{margin-top:13px;color:#ffe1b7;font-size:clamp(2.1rem,3.4vw,3.5rem)}
+#herbs .giftTop p{color:var(--tint);letter-spacing:.16em}.gifts{display:grid;grid-template-columns:1.55fr 1fr;gap:5%;align-items:center}
+.focusPic{position:relative;display:block;border:1px solid #f1d09d73;border-radius:12px;background:#101e35;width:100%;overflow:hidden;cursor:zoom-in}
+.focusPic img{display:block;width:100%;height:auto;aspect-ratio:1.5;object-fit:contain;transition:transform .5s}.focusPic:hover img{transform:scale(1.015)}
+.focusPic span,#largeGift .close{width:44px;height:44px;display:grid;place-items:center;position:absolute;top:14px;right:14px;color:#ffdda6;border:1px solid #efcb9473;border-radius:50%;background:#101e35dc}
+.giftViews{display:flex;align-items:center;justify-content:center;gap:22px;padding-top:18px}
+.giftViews button{font-size:.93rem;letter-spacing:.05em;color:var(--muted);border-bottom:1px solid transparent;padding-bottom:4px}.giftViews button[aria-pressed=true]{color:var(--tint);border-color:var(--tint)}
+.giftList button{width:100%;display:flex;align-items:center;gap:20px;padding:16px 0;text-align:left;border-bottom:1px solid var(--border)}
+.giftList img{width:29%;aspect-ratio:1.5;object-fit:cover;border-radius:5px;transition:.3s;outline-offset:3px}
+.giftList b{display:block;font:600 clamp(1.14rem,1.6vw,1.7rem)/1.5 var(--cn);letter-spacing:.05em}
+.giftList small{color:var(--muted);font-size:.9rem}
+.giftList button:after{content:"";margin-left:auto;width:9px;height:9px;border:1px solid #e3c3949c;transform:rotate(45deg);margin-right:6px;transition:.3s}
+.giftList button[aria-pressed=true]:after{background:#edc283;box-shadow:0 0 14px #efcd8d77}.giftList button[aria-pressed=true] img{outline:1px solid #efcc97}.giftList button:is(:hover,[aria-pressed=true]) b{color:#ffdb9e}
+#giftInfo{margin:20px 0;font-size:1rem;min-height:4em}.gift .caption{margin:28px auto 60px}#purchase{scroll-margin-top:10px}
+#largeGift{padding:0;max-width:95vw;width:fit-content;max-height:94svh;overflow:visible;border-radius:10px}
+#largeGift img{display:block;max-width:94vw;max-height:86svh;width:auto;height:auto;border-radius:9px}
+#largeGift .close{z-index:2;top:-16px;right:0}
+@media(max-width:880px){
+ .gifts{grid-template-columns:1fr;gap:22px}.giftTop{margin-bottom:22px}.giftTop p{display:none}.gift{margin-top:36px;padding-top:42px}
+ .giftList{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.giftList button{flex-direction:column;gap:10px;padding:0 0 10px;text-align:center;border-bottom:1px solid #b7cdf533}
+ .giftList button[aria-pressed=true]{border-bottom-color:var(--tint)}.giftList img{width:100%}.giftList button:after{display:none}.giftList small{display:none}
+ .giftList b{font-size:1.06rem}.giftOptions .btn{width:100%}
+ #giftInfo{margin:18px 0;min-height:0}.gift .caption{margin:22px auto 42px}
+ .gallery{display:flex;flex-direction:column;justify-content:space-between}.giftViews{padding-top:12px;gap:18px}.giftViews button{font-size:.9rem}.focusPic span{width:36px;height:36px;top:8px;right:8px}
+}
+@media(max-width:380px){.giftList b{font-size:.95rem}}
+
+.giftFoot{height:46px;display:flex;justify-content:center;align-items:center;padding-top:12px}
+.giftViews[hidden],#styleLabel[hidden]{display:none!important}.giftViews{padding-top:0}
+#styleLabel{color:#e9c99c;font-size:.88rem;letter-spacing:.12em}
+.gift .focusPic{padding:0}.giftList button{cursor:pointer}.giftList b{white-space:nowrap}
+@media(max-width:880px){.giftFoot{height:38px;padding-top:8px}#styleLabel{font-size:.8rem}.gifts{gap:14px}}
+
+/* Professional roles in the introduction and biography */
+.positions{flex-wrap:wrap;gap:.35em .85em;line-height:1.6;letter-spacing:.025em;color:#fff7e9}
+.positions b{color:var(--tint);font-weight:600}
+.positions span{white-space:nowrap}
+.bio h2{margin-bottom:16px}
+.bio .positions{font-size:clamp(1.05rem,1.25vw,1.24rem);margin-bottom:22px}
+@media(max-width:960px) and (min-width:851px){
+ .bio .positions{font-size:1rem;column-gap:.65em}
+}
+@media(max-width:540px){
+ .positions,.bio .positions{flex-direction:column;align-items:flex-start;gap:4px;font-size:1rem;letter-spacing:.025em}
+ .positions em{display:none}
+ .positions b{display:inline-block;width:4.3em}
+ .bio .positions{margin-bottom:18px;font-size:1.06rem}
+ .intro .positions{line-height:1.5}
+}
+
+/* Keep daily blends in the same editorial sequence as the herbs and gifts. */
+.herbGuide{display:flex;align-items:center;justify-content:center;gap:1.2em;letter-spacing:.12em;color:#f7dfbd;font-size:clamp(1rem,1.21vw,1.16rem)}
+.herbGuide a{padding:8px 0;transition:color .2s}
+.herbGuide a:hover,.blendIndex:hover{color:white}
+.herbGuide i{width:5px;height:5px;transform:rotate(45deg);background:var(--tint);opacity:.72}
+#roots{scroll-margin-top:32px}
+#daily{scroll-margin-top:8px}
+.blendTabs{display:flex;align-items:center;gap:clamp(22px,3vw,50px);align-self:end}
+.blendTabs button{position:relative;min-height:46px;letter-spacing:.07em;font-weight:500;font-size:clamp(1.03rem,1.35vw,1.24rem);color:#cfdaeb;transition:color .25s}
+.blendTabs button:after{content:"";position:absolute;bottom:0;left:0;width:100%;height:2px;background:var(--glint);transform:scaleX(0);transition:transform .3s}
+.blendTabs button:hover,.blendTabs [aria-pressed=true]{color:#ffdb9e}
+.blendTabs [aria-pressed=true]:after{transform:scaleX(1)}
+.blendLayout{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:5%}
+.blendVisual{width:100%;position:relative;display:block;cursor:zoom-in;overflow:hidden;border-radius:12px;background:#101e35;border:1px solid #f1d09d73;aspect-ratio:1.5}
+.blendVisual img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .5s}
+.blendVisual:hover img{transform:scale(1.012)}
+.blendVisual span{width:42px;height:42px;display:grid;place-items:center;position:absolute;right:14px;top:14px;color:#ffdda6;border:1px solid #efcb9473;border-radius:50%;background:#101e35dc}
+.blendTools,.blendPage,.blendIndex,.blendPage button{display:flex;align-items:center}
+.blendTools{justify-content:space-between;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--border);color:#f3d29e}
+.blendIndex{gap:10px;min-height:44px;font-size:1rem;letter-spacing:.05em}
+.blendIndex svg{width:18px;height:18px}
+.blendPage{gap:12px;font:1rem/1.4 Georgia,serif;font-variant-numeric:tabular-nums}
+.blendPage button{justify-content:center;min-height:44px;width:44px;border-radius:50%;transition:background .25s}
+.blendPage button:hover{background:#f1d3a317}
+.blendPage button svg{width:22px;height:22px}
+.blendPage .forward{transform:rotate(180deg)}
+.blendPage output{min-width:62px;text-align:center;letter-spacing:.045em;color:#f8d8a6}
+.blendCopy h4{margin:clamp(16px,1.8vw,28px) 0 12px;line-height:1.48;font-size:clamp(1.45rem,2.1vw,2.15rem);font-family:var(--cn);font-weight:600;color:#fff5e5;letter-spacing:.035em}
+#herbs .blendCopy p{font-size:1rem;line-height:1.92;min-height:3.84em;max-width:34em;text-wrap:pretty}
+.blendSpecs{display:flex;align-items:flex-start;gap:0;margin:clamp(16px,1.7vw,28px) 0 0;color:#f8deb0}
+.blendSpecs div{padding:0 clamp(16px,2.2vw,36px);border-left:1px solid var(--border)}
+.blendSpecs div:first-child{padding-left:0;border:none}
+.blendSpecs div:last-child{padding-right:0}
+.blendSpecs dt{color:#bacbe0;font-size:.9rem;letter-spacing:.07em}
+.blendSpecs dd{margin:3px 0 0;font-size:1.05rem;white-space:nowrap;font-weight:500}
+#askBlend{margin-top:clamp(22px,2vw,34px)}
+#askBlend svg{width:17px;height:17px}
+#daily .caption{margin:24px auto 0}
+#blendMenu{width:min(92vw,680px);border:1px solid #f1d09d66;padding:40px;background:linear-gradient(158deg,#233d60,#11243f 70%);border-radius:16px;max-height:80vh;max-height:80svh;overflow:auto}
+#blendMenu .over{color:var(--tint);margin-bottom:12px}
+#blendMenu h3{color:#ffe2b9}
+#blendMenu .close{background:#142944;border:1px solid #c6a67b66;border-radius:50%}
+.flavors{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-top:20px}
+.flavors[hidden]{display:none}
+.flavors button{min-height:56px;text-align:left;border-top:1px solid #ffffff26;font-size:1rem;display:flex;gap:12px;align-items:center}
+.flavors button:before{content:"";display:block;width:7px;height:7px;flex:none;transform:rotate(45deg);border:1px solid #e3c3949c;margin-left:3px}
+.flavors button[aria-pressed=true],.flavors button:hover{color:#ffda9f}
+.flavors button[aria-pressed=true]:before{background:var(--tint)}
+#blendView{padding:0;max-width:95vw;width:fit-content;max-height:94svh;overflow:visible;border-radius:10px}
+#blendView img{display:block;width:auto;height:auto;max-width:94vw;max-height:85vh;max-height:85svh;border-radius:9px}
+#blendView .close{z-index:2;right:0;top:-14px;border:1px solid #efcb948c;border-radius:50%;background:#101e35e6;color:var(--tint)}
+#blendInCart{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 0;color:#ffdb9e;font-size:.95rem}
+#blendInCart[hidden]{display:none}
+#blendInCart button{color:#ffe2b9;text-decoration:underline;text-underline-offset:4px;min-height:40px}
+@media(max-width:1100px){
+ .blendLayout{grid-template-columns:1.08fr 1fr;gap:4%}
+ .blendSpecs div{padding:0 16px}.blendSpecs dd{font-size:1rem}
+ .blendTools{padding-bottom:6px}
+}
+@media(max-width:880px){
+ .blendLayout{grid-template-columns:1fr;gap:16px}
+ .blendTabs{gap:20px}
+ .blendInfo{width:100%}
+ .blendCopy h4{font-size:clamp(1.47rem,4.8vw,1.95rem)}
+ .blendVisual span{width:36px;height:36px;top:8px;right:8px}
+ #askBlend{width:100%;min-height:48px}
+ #herbs .blendCopy p{max-width:none;min-height:0}
+ .blendSpecs div{padding:0 clamp(16px,5vw,35px)}
+}
+@media(max-width:660px){
+ #daily .giftTop{display:block;margin-bottom:20px}
+ .blendTabs{justify-content:space-between;gap:8px;margin-top:14px;border-bottom:1px solid var(--border)}
+ .blendTabs button{min-width:15%;font-size:1rem}
+ .herbGuide{font-size:.98rem;gap:.85em;letter-spacing:.05em}
+ .blendTools{padding:0 0 6px}
+ .blendPage{gap:4px;margin-right:-8px}
+ .blendSpecs div{padding:0 4vw}
+ .blendSpecs dd{font-size:1rem}
+ #blendMenu{padding:28px 22px 16px}
+ .flavors{grid-template-columns:1fr;margin-top:18px}
+ .flavors button{min-height:50px}
+ #daily .caption{font-size:.79rem;margin-top:16px}
+ .blendIndex{gap:7px}
+}
+@media(max-width:370px){
+ .herbGuide{font-size:.93rem;gap:.65em;letter-spacing:0}
+ .blendSpecs div{padding:0 3.3vw}.blendSpecs dd{font-size:.94rem}
+ .blendPage{gap:0}.blendIndex{font-size:.94rem}
+}
+@media(max-width:660px){
+ #daily{padding-top:30px}
+ #daily .giftTop h3{margin-top:9px}
+ #daily .giftTop{margin-bottom:16px}
+ .blendTabs{margin-top:8px}
+ .blendLayout{gap:10px}
+ .blendCopy h4{margin:12px 0 6px}
+ #herbs .blendCopy p{line-height:1.78}
+ #askBlend{margin-top:18px}
+ #daily .caption{font-size:.8rem;line-height:1.7;text-wrap:balance}
+}
+
+dialog.legacyDialog:not([open]){display:none!important}
+dialog.legacyDialog[open]{position:fixed;top:0;left:0;right:0;bottom:0;display:block;z-index:200;height:fit-content;margin:auto;max-height:85vh;overflow-y:auto;box-shadow:0 0 0 100vmax #0d192cda}
+</style>
 </head>
 <body>
 <svg class="svgdefs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -54,7 +390,7 @@
 <div class="role positions" aria-label="任职信息"><span><b>数绘星云</b> · 企业 AI 咨询顾问</span><em aria-hidden="true"></em><span><b>陇山源</b> · 总经理</span></div>
 <p>我是郭梓滢，英文名 Stella。在杭州，我和数绘星云的工程师一起梳理业务流程、设计 AI 试点，再和客户用真实订单验收。</p>
 <p>接到一张急单，销售想知道能不能按时交货，工厂得先核库存、看产能。我的工作是把各岗位的判断依据理清，让 AI 帮忙查数据、排方案，交期由负责人确认。</p>
-<p>在陇山源，我负责甘肃中药材的产地直采与供货。拿黄芪来说，客户要做门店零售，还是定制节日礼盒？用途不同，规格、包装和交期也要分别确认。</p>
+<p>在陇山源，我负责甘肃中药材的产地直采与供货。拿黄芪来说，有人想搭小米、山药煮粥，有人想炖一锅鸡汤，也有人想定制节日礼盒。我会先问清用途，再和客户一起选规格、定包装。</p>
 <div class="metrics"><div><strong>28<small> 万+</small></strong>出海匠注册用户</div><div><strong>100<small>+</small></strong>公司服务的头部品牌</div></div>
 <div class="source">数据来自数绘星云 2026 年 11 月公司介绍。</div>
 </div>
@@ -92,12 +428,34 @@
 </div></section>
 <section id="herbs" class="pad">
 <div class="wrap">
-<div class="herbtitle reveal"><div class="over">Gansu · China</div><h2>陇山源<span>本草</span></h2><p>甘肃中药材 · 产地直采</p></div>
+<div class="herbtitle reveal"><div class="over">Gansu · China</div><h2>陇山源<span>本草</span></h2><div class="herbGuide" role="group" aria-label="陇山源产品"><a href="#roots">甘肃产地直采</a><i></i><a href="#daily">药食同源</a><i></i><a href="#gifts">本草礼盒</a></div></div>
 <div class="herbshop reveal">
-<div class="herbpick" aria-label="陇山源 · 四味甘肃本草">
+<div class="herbpick" id="roots" aria-label="陇山源 · 四味甘肃本草">
 <div><i></i>陇西黄芪</div><div><i></i>白条党参</div><div><i></i>岷县当归</div><div><i></i>红皮甘草</div>
 </div>
 <p class="caption">药材为 AI 示意图</p>
+<section class="gift" id="daily" aria-labelledby="dailyTitle">
+<div class="giftTop">
+<div><div class="over">Longshanyuan blends</div><h3 id="dailyTitle">药食同源</h3></div>
+<div class="blendTabs" role="group" aria-label="选择系列"><button aria-pressed="true" aria-controls="blendPanel">粥料</button><button aria-pressed="false" aria-controls="blendPanel" data-photo="media/food-soup.webp">汤料</button><button aria-pressed="false" aria-controls="blendPanel" data-photo="media/food-tea.webp">袋泡茶</button><button aria-pressed="false" aria-controls="blendPanel" data-photo="media/food-botanicals.webp">泡酒料</button></div>
+</div>
+<div class="blendLayout" id="blendPanel">
+<button class="blendVisual" aria-haspopup="dialog" aria-label="放大查看粥料系列包装"><img id="blendPhoto" width="1536" height="1024" src="media/food-grain.webp" alt="陇山源 · 谷物粥料系列包装与搭配示意" loading="lazy"><span><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg></span></button>
+<div class="blendInfo">
+<div class="blendTools">
+<button class="blendIndex" aria-haspopup="dialog" aria-controls="blendMenu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span id="blendIndexText">全部粥料</span></button>
+<div class="blendPage"><button id="blendPrev" aria-label="上一款"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button><output id="blendNumber">01 / 06</output><button id="blendNext" class="forward" aria-label="下一款"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button></div>
+</div>
+<div class="blendCopy" aria-live="polite" aria-atomic="true">
+<h4 id="blendName">黄芪小米山药粥料</h4>
+<p id="blendDesc">早起煮一锅小米粥，添些山药和黄芪。小米清香，山药软糯，配一碟小菜刚好。</p>
+<dl class="blendSpecs" id="blendSpecs"><div><dt>包装</dt><dd>独立分包</dd></div><div><dt>保质期</dt><dd>12 个月</dd></div></dl>
+</div>
+
+</div>
+</div>
+<p class="caption">AI 包装示意图 · 配料与规格以实物标签为准</p>
+</section>
 <section class="gift" id="gifts" aria-labelledby="giftTitle">
 <div class="giftTop"><div><div class="over">Longshanyuan gifts</div><h3 id="giftTitle">陇山源礼盒</h3></div><p>陇山源 · 本草礼盒</p></div>
 <div class="gifts">
@@ -124,6 +482,46 @@
 <div class="end"><div><div class="over">Get in touch</div><h2>和我聊聊吧</h2><p>企业 AI 项目、陇山源合作，都可以直接联系我。</p><div class="actions"><button data-contact class="btn primary"><svg><use href="#message"/></svg>微信联系</button><a download="郭梓滢-Stella.vcf" class="btn glass" href="media/stella.vcf">存入通讯录</a></div></div>
 <div class="details"><a href="tel:+8618458866143">184 5886 6143</a><a href="mailto:stella_gzy@outlook.com">stella_gzy@outlook.com</a><p>数绘星云（杭州）科技有限责任公司<br>杭州市钱塘区白杨街道元创公园 1 幢 18 楼</p></div>
 </div><div class="base"><span>© Stella Guo</span><span>肖像与单味药材为 AI 示意 · <a href="media/credits.txt" target="_blank" rel="noopener">行业摄影来源</a></span><a href="#home">回到顶部</a></div></div></footer>
+<dialog id="blendMenu" aria-labelledby="blendMenuTitle"><button class="close" aria-label="关闭"><svg><use href="#plus"/></svg></button><div class="over">陇山源 · 药食同源</div><h3 id="blendMenuTitle">谷物粥料</h3>
+<div class="flavors" data-series="谷物粥料" data-spec="[[&quot;包装&quot;, &quot;独立分包&quot;], [&quot;保质期&quot;, &quot;12 个月&quot;]]">
+<button aria-pressed="true" data-note="早起煮一锅小米粥，添些山药和黄芪。小米清香，山药软糯，配一碟小菜刚好。">黄芪小米山药粥料</button>
+<button aria-pressed="false" data-note="把当归与红枣、黑芝麻搭在一起。枣的甜香衬着芝麻的浓香，适合喜欢谷物甜粥的人。">当归红枣黑芝麻粥料</button>
+<button aria-pressed="false" data-note="喜欢清淡的粥，可以试试党参配莲子和百合。莲子的绵密与百合的清甜相得益彰。">党参莲子百合粥料</button>
+<button aria-pressed="false" data-note="黑芝麻和核桃带来浓郁的坚果香，与黄芪同搭，适合喜欢香浓口味的早餐。">黄芪黑芝麻核桃粥料</button>
+<button aria-pressed="false" data-note="一边是山药的绵软，一边是薏米的颗粒感。搭配党参，给一碗家常粥添些层次。">党参山药薏米粥料</button>
+<button aria-pressed="false" data-note="以山药和小米搭配黄芪，适合喜欢软糯口感的家庭。周末煮上一锅，和家人慢慢吃。">黄芪山药小米粥料</button>
+</div>
+<div class="flavors" data-series="膳食汤料" data-spec="[[&quot;包装&quot;, &quot;30 克 × 5 袋&quot;], [&quot;净含量&quot;, &quot;150 克&quot;], [&quot;保质期&quot;, &quot;365 天&quot;]]" hidden>
+<button aria-pressed="true" data-note="黄芪和当归配老母鸡，适合一家人围桌时慢炖一锅。鸡汤的鲜味里，带着一缕草木香。">黄芪当归母鸡汤料</button>
+<button aria-pressed="false" data-note="炖乌鸡时搭配党参和山药，衬出鸡汤的鲜甜。喜欢山药绵软口感的，可以从这款选起。">党参山药乌鸡汤料</button>
+<button aria-pressed="false" data-note="羊肉汤配上生姜的辛香和黄芪的草木气息，适合天冷时端上桌。">黄芪生姜羊肉汤料</button>
+<button aria-pressed="false" data-note="红枣的甜香与当归的香气相伴，搭配排骨，适合喜欢汤里带一点甜味的人。">当归红枣排骨汤料</button>
+<button aria-pressed="false" data-note="陈皮有清楚的柑橘香，与党参搭配，给清淡的瘦肉汤添一层香气。">党参陈皮瘦肉汤料</button>
+<button aria-pressed="false" data-note="想做一锅家常鱼汤，可以用黄芪和茯苓搭配鲫鱼，让鱼鲜做主角。">黄芪茯苓鲫鱼汤料</button>
+<button aria-pressed="false" data-note="浓厚的牛肉汤底，配黄芪和党参。家里炖牛肉时，也可以留一碗汤配面。">黄芪党参牛肉汤料</button>
+<button aria-pressed="false" data-note="党参与芡实配鸭肉，鸭汤鲜香，芡实带着谷物的口感。适合周末从容炖一锅。">党参芡实鸭汤料</button>
+<button aria-pressed="false" data-note="党参加当归，配排骨慢炖。比起红枣的甜香，这一款更突出本草的味道。">党参当归排骨汤料</button>
+<button aria-pressed="false" data-note="山楂带一点果酸，配上黄芪和排骨，给熟悉的家常肉汤换个口味。">黄芪山楂排骨汤料</button>
+<button aria-pressed="false" data-note="莲子绵密，党参微甜。搭配瘦肉炖汤，适合一顿清淡的家常晚饭。">党参莲子瘦肉汤料</button>
+<button aria-pressed="false" data-note="黄芪配艾叶，取的是艾叶独特的草木香。炖羊肉时，和生姜款各有风味。">黄芪艾叶羊肉汤料</button>
+<button aria-pressed="false" data-note="当归香气鲜明，玉竹清甜。两味搭配乌鸡，适合喜欢本草香的家庭。">当归玉竹乌鸡汤料</button>
+</div>
+<div class="flavors" data-series="袋泡茶" data-spec="[[&quot;包装&quot;, &quot;10 克 × 10 包&quot;], [&quot;净含量&quot;, &quot;100 克&quot;], [&quot;保质期&quot;, &quot;12 个月&quot;]]" hidden>
+<button aria-pressed="true" data-note="黄芪有淡淡的草木香，枸杞添一丝果甜。独立小包装，放在办公桌边，午后随手泡一杯。">黄芪枸杞代泡茶</button>
+<button aria-pressed="false" data-note="红枣的甜香衬出当归的本草气息，适合喜欢枣香的人。">当归红枣代泡茶</button>
+<button aria-pressed="false" data-note="党参与茯苓相配，风味清淡。想把下午茶换成一杯简单的本草茶，可以看看这一款。">党参茯苓代泡茶</button>
+<button aria-pressed="false" data-note="黄芪配玉竹，带着淡淡的草木清香。独立分包，适合随身带上一两包。">黄芪玉竹代泡茶</button>
+<button aria-pressed="false" data-note="党参和麦冬的搭配，侧重本草本身的清甜。喜欢口味轻一些的，可以从这款选起。">党参麦冬代泡茶</button>
+</div>
+<div class="flavors" data-series="泡酒料" data-spec="[[&quot;包装&quot;, &quot;50 克 × 4 包&quot;], [&quot;净含量&quot;, &quot;200 克&quot;]]" hidden>
+<button aria-pressed="true" data-note="黄芪和党参配在一起，突出根茎类本草的香气。每盒四包干料，供泡酒搭配。">黄芪党参泡酒料</button>
+<button aria-pressed="false" data-note="当归的草木香与红枣的果香相衬。喜欢枣香，又想保留本草气息，可以看这一款。">当归红枣泡酒料</button>
+<button aria-pressed="false" data-note="桑葚和枸杞的搭配以果香为主，酸甜风味相衬。采用独立分包，便于按需选购。">桑葚枸杞泡酒料</button>
+<button aria-pressed="false" data-note="桂圆与红枣都带有浓郁的干果甜香。两味搭配，适合偏爱传统果干风味的人。">桂圆红枣泡酒料</button>
+<button aria-pressed="false" data-note="黄精搭配桑葚，一味本草、一味果干。想同时保留草木香和果香，可以选这组搭配。">黄精桑葚泡酒料</button>
+</div>
+</dialog>
+<dialog id="blendView" aria-label="系列包装大图"><button class="close" aria-label="关闭"><svg><use href="#plus"/></svg></button><img alt="陇山源系列包装"></dialog>
 <dialog id="largeGift" aria-label="礼盒大图"><button class="close" aria-label="关闭"><svg><use href="#plus"/></svg></button><img alt="礼盒包装大图"></dialog>
 <dialog id="card" aria-labelledby="cardtitle"><button class="close" aria-label="关闭"><svg><use href="#plus"/></svg></button>
 <h3 id="cardtitle">联系郭梓滢 Stella</h3><p class="guide"></p>
@@ -133,4 +531,173 @@
 <div class="info"><a href="mailto:stella_gzy@outlook.com">stella_gzy@outlook.com</a><button data-copy="stella_gzy@outlook.com" aria-label="复制邮箱"><svg><use href="#copy"/></svg></button></div>
 <a class="btn primary" href="media/stella.vcf" download="郭梓滢-Stella.vcf">存入通讯录</a></dialog>
 <dialog id="work" aria-labelledby="worktitle"><button class="close" aria-label="关闭"><svg><use href="#plus"/></svg></button><div class="over">AI workflow</div><h3 id="worktitle"></h3><div class="steps"></div><div class="actions"><button class="btn primary" data-contact="企业 AI 咨询">联系 Stella</button></div></dialog>
-</body></html>
+<script>const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+if(typeof document.createElement('dialog').showModal!=='function'){
+ all('dialog').forEach(d=>{
+  d.classList.add('legacyDialog');
+  d.showModal=function(){this.setAttribute('open','');this.querySelector('.close').focus()};
+  d.close=function(){this.removeAttribute('open')};
+ });
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')all('dialog[open]').forEach(d=>d.close())});
+}
+const header=$('header'),menu=$('.menu'),home=$('#home'),card=$('#card'),work=$('#work');
+function setMenu(open){header.classList.toggle('open',open);menu.setAttribute('aria-expanded',open)}
+menu.onclick=()=>setMenu(!header.classList.contains('open'));
+document.addEventListener('click',e=>{if(!menu.contains(e.target))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+function scrollState(){
+ header.classList.toggle('solid',scrollY>40);
+ const current=all('main>section').filter(x=>x.getBoundingClientRect().top<innerHeight*.35).pop();
+ all('nav a').forEach(a=>{let on=a.hash==='#'+(current&&current.id);a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
+}
+window.addEventListener('scroll',scrollState,{passive:true});scrollState();
+const clock=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',second:'2-digit'});
+function tick(){$('time').textContent=clock.format(new Date())}tick();setInterval(tick,1000);
+if('IntersectionObserver' in window){
+const show=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.remove('wait');show.unobserve(entry.target)}}),{rootMargin:'100px'});
+all('.reveal').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('wait');show.observe(el)}})
+}
+const scenes=[
+ ['物流与供应链','同一票货有多家报价，费用口径不同。运输途中，报关、操作和财务都要查到当时的约定。','合并装箱单与需求，按币种、计费单位和附加费比价。跟踪查验、放行和到港节点，对账时标出差异行。','采购拿到同口径比价表，操作跟进异常工单，财务凭变更记录复核差额。缺少原始依据时交给经手人补证。'],
+ ['营销与内容','品牌准备发布新品，需要从目标市场、用户反馈和素材里找到值得测试的卖点。','用出海匠整理选品和达人线索，用 Brigo 将产品素材整理成不同脚本和视频版本，关联素材与投放反馈。','编导核实卖点，投手确认预算，运营拿到素材和渠道复盘表。对比产出、返修和获客成本。'],
+ ['生产与制造','客户临时加单，计划员要知道哪些物料有缺口、哪些产线有空档，以及会影响哪些订单。','按权限汇总 ERP 订单、WMS 库存和 MES 产能数据，列出备料缺口，比较不同排产方案及交期变化。','计划员审核排程建议。确认后通知采购、车间和销售，保留调整依据。对外交期由负责人承诺。'],
+ ['销售与财务','线索分散在网站、企微和邮件里，销售从询盘跟到回款，经常需要反复查记录。','整理客户需求和报价草稿，匹配合同、订单、发票及收款记录。按节点生成待办，提醒跟进逾期事项。','销售确认成交条件，财务复核应收明细和异常记录，关键操作保留审批和处理痕迹。'],
+ ['知识与组织','产品政策经常更新，新员工和客服遇到同一个问题，有时会找到不同版本的答案。','按岗位权限检索制度、产品手册和服务记录，回复时带上出处与版本。遇到冲突或没有明确依据时转给负责人。','交付带来源的知识问答、客服回复草稿和员工培训题库。由业务负责人审核新增内容，按真实问题复测。'],
+ ['项目与系统集成','客户需求、渠道报备和项目进度分散在不同系统，跨部门交接时很难找到下一位责任人。','连接企微、钉钉、飞书与自有系统，按规则分派工单、跟踪交付和签收，汇总渠道数据与经营周报。','交付待办、里程碑和异常清单。按角色核对访问权限，测试接口中断后的人工接管，再交给内部团队。']
+];
+all('[data-job]').forEach((b,i)=>b.onclick=()=>{
+ const [title,...texts]=scenes[i];$('#worktitle').textContent=title;
+ $('.steps').innerHTML=texts.map((p,k)=>'<b>'+['业务起点','AI 处理','交付与复核'][k]+'</b><p>'+p+'</p>').join('');
+ $('#work [data-contact]').dataset.contact=title+'咨询';work.showModal();work.scrollTop=0;
+});
+all('dialog').forEach(d=>{d.querySelector('.close').onclick=()=>d.close();d.onclick=e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}}});
+
+function contact(message){work.close();$('.guide').textContent=message;card.showModal();card.scrollTop=0}
+all('[data-contact]').forEach(b=>b.onclick=()=>contact(b.dataset.contact?'添加微信时，可以备注「'+b.dataset.contact+'」。':''));
+async function copy(value){
+ try{await navigator.clipboard.writeText(value);return true}catch(err){
+ const field=document.createElement('textarea');field.value=value;field.style='position:fixed;top:0;left:0;opacity:0;pointer-events:none';(document.querySelector('dialog[open]')||document.body).append(field);field.select();
+ let ok=false;try{ok=document.execCommand('copy')}catch(err){}field.remove();return ok
+ }}
+all('[data-copy]').forEach(b=>b.onclick=async()=>{$('.guide').textContent=await copy(b.dataset.copy)?'已复制到剪贴板':'请长按联系方式复制'});
+const canvas=$('canvas'),ctx=canvas.getContext('2d'),motion=$('.motion');
+let w,h,stopped=matchMedia('(prefers-reduced-motion:reduce)').matches,visible=true,raf=0,last=0,phase=0,px=.52,py=.62,tx=.52,ty=.62,halo;
+const stars=Array.from({length:48},()=>[Math.random(),Math.random(),Math.random(),Math.random()*6]);
+const dust=Array.from({length:230},()=>[Math.random(),Math.random(),Math.random(),Math.random()*6]);
+function resize(){
+ const ratio=Math.min(devicePixelRatio,2);w=home.clientWidth;h=home.clientHeight;canvas.width=w*ratio;canvas.height=h*ratio;ctx.setTransform(ratio,0,0,ratio,0,0);
+ halo=ctx.createLinearGradient(0,0,w,0);['#8c673e','#f1c58c','#a0896b','#ffdfa8','#c5a873','#be9360'].forEach((color,i)=>halo.addColorStop(i/5,color));
+ draw(phase)
+}
+function draw(t){
+ ctx.clearRect(0,0,w,h);ctx.globalCompositeOperation='lighter';
+ px+=(tx-px)*.055;py+=(ty-py)*.055;const small=w<=720;
+ for(const [x,y,r,p] of stars){
+ if(y<.61)continue;
+ const k=.5+.5*Math.sin(p+t*1.3);
+ ctx.fillStyle='#f8d9ad';ctx.globalAlpha=(.19+.69*k)*r;
+ const u=x*w+(px-.5)*r*24,v=y*h+(py-.5)*r*16;ctx.beginPath();ctx.arc(u,v,.38+r*.88,0,Math.PI*2);ctx.fill();
+ if(r>.95&&y<.8){ctx.globalAlpha*=.68;ctx.fillRect(u-.35,v-4,.7,8);ctx.fillRect(u-3,v-.35,6,.7)}
+ }
+ const amp=small?20:Math.min(h*.10,100),base=h-(small?82:Math.min(h*.125,136));
+ const wave=(x,s)=>base+amp*(.46*Math.sin(6.8*x+.5*Math.sin(t*.36)+s*.85-.25)+.31*Math.sin(x*10.6+s*1.9-t*.35)+s*.38-1.38*x**6+.7*(py-.55)*Math.exp(-((x-px)**2)*20));
+ ctx.strokeStyle=halo;ctx.fillStyle=halo;
+ for(let i=0;i<48;i++){
+ const s=i/47-.55;ctx.globalAlpha=i===20?.8:.04+.1*(1-Math.abs(s*2));ctx.lineWidth=i===20?1.2:.55;
+ ctx.beginPath();for(let j=0;j<=160;j++){const x=j/160;ctx.lineTo(w*x,wave(x,s))}ctx.stroke()
+ }
+ for(const [x,y,r,p] of dust){
+ const u=(x+t*.014*(r+.35))%1;const v=wave(u,y-.5)+Math.sin(p+t*.65)*r*r*amp*.25;
+ ctx.globalAlpha=(.5+.45*Math.sin(3*t+p))*r;ctx.fillRect(u*w,v,.5+r*1.15,.5+r*1.15)
+ }
+ ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over'
+}
+function frame(now){if(stopped||!visible){raf=0;return}if(now-last>30){phase+=Math.min(.06,(now-last)/1000);last=now;draw(phase)}raf=requestAnimationFrame(frame)}
+function run(){if(!raf&&!stopped&&visible)raf=requestAnimationFrame(frame)}
+function mode(){document.body.classList.toggle('still',stopped);motion.setAttribute('aria-label',stopped?'开启动效':'暂停动效');motion.title=motion.getAttribute('aria-label');run()}
+home.addEventListener('pointermove',e=>{tx=e.clientX/w;ty=e.clientY/h},{passive:true});
+motion.onclick=()=>{stopped=!stopped;mode()};window.addEventListener('resize',resize);resize();mode();
+if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;run()}).observe(home);
+
+const gifts=all('.giftList button'),views=all('.giftViews button'),imageBox=$('#boxPhoto'),zoomGift=$('#largeGift');
+
+const giftNames=gifts.map(b=>b.querySelector('b').textContent);
+const descriptions=[$('#giftInfo').textContent,'黄芪、党参、当归、枸杞分罐收纳，配同色手提袋。适合节日走访和商务赠礼。','绛红礼盒配烫金汤盅纹样，汤料独立分装。适合家庭分享、节日探亲或员工福利。'];
+const captions=[imageBox.alt,'东方四宝手提袋和四罐礼盒','家常汤礼绛红手提袋和独立分装'];
+const styleLabel=$('#styleLabel');
+let giftIndex=0;
+function previewGift(detail=false){
+ const b=gifts[giftIndex];
+ const url=detail?views[1].dataset.photo:b.querySelector('img').getAttribute('src');
+ imageBox.src=url;
+ imageBox.alt=detail?'东方四宝开盒细节，黄芪、党参、当归、枸杞':captions[giftIndex];
+ if(!stopped&&imageBox.animate)imageBox.animate([{opacity:.45},{opacity:1}],{duration:340,easing:'ease-out'});
+ views.forEach((v,i)=>v.setAttribute('aria-pressed',i===Number(detail)));
+}
+views.forEach((b,i)=>b.onclick=()=>previewGift(i===1));
+gifts.forEach((b,i)=>b.onclick=()=>{
+ giftIndex=i;gifts.forEach((v,k)=>v.setAttribute('aria-pressed',i===k));
+ $('.giftViews').hidden=i!==1;
+ styleLabel.hidden=i===1;styleLabel.textContent=i===0?'木纹翻盖礼盒 · 三罐装':b.querySelector('small').textContent;
+ previewGift();$('#giftInfo').textContent=descriptions[i];
+
+});
+$('.focusPic').onclick=()=>{const photo=zoomGift.querySelector('img');photo.src=imageBox.src;photo.alt=imageBox.alt;zoomGift.showModal()};
+
+// The four series share the photography, type and controls of the gift section.
+(()=>{
+ const types=all('.blendTabs button'),groups=all('#blendMenu .flavors');
+ const menu=$('#blendMenu'),image=$('#blendPhoto'),viewer=$('#blendView');
+ const selected=types.map(()=>0);
+ const imageSources=types.map(b=>b.dataset.photo||image.getAttribute('src'));
+ let series=0;
+ const format=n=>String(n).padStart(2,'0');
+ function fade(el){
+  if(!stopped&&el.animate)el.animate([{opacity:.42,transform:'translateY(4px)'},{opacity:1,transform:'translateY(0)'}],{duration:290,easing:'ease-out'});
+ }
+ function choose(i,position){
+  const group=groups[i],type=types[i],buttons=[...group.querySelectorAll('button')];
+  const which=(position+buttons.length)%buttons.length,item=buttons[which];
+  const newSeries=series!==i;
+  selected[i]=which;
+  series=i;
+  types.forEach((btn,k)=>btn.setAttribute('aria-pressed',i===k));
+  groups.forEach((g,k)=>g.hidden=i!==k);
+  buttons.forEach(b=>b.setAttribute('aria-pressed',b===item));
+  $('#blendNumber').textContent=format(which+1)+' / '+format(buttons.length);
+  $('#blendName').textContent=item.textContent;
+  $('#blendDesc').textContent=item.dataset.note;
+  $('#blendIndexText').textContent='全部'+type.textContent;
+  $('#blendMenuTitle').textContent=group.dataset.series;
+  if(newSeries){
+   image.src=imageSources[i];image.alt='陇山源 · '+group.dataset.series+'系列包装与搭配示意';
+   $('.blendVisual').setAttribute('aria-label','放大查看'+type.textContent+'系列包装');
+   const specs=$('#blendSpecs');specs.textContent='';
+   for(const [key,value] of JSON.parse(group.dataset.spec)){
+    const wrap=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');
+    dt.textContent=key;dd.textContent=value;wrap.append(dt,dd);specs.append(wrap);
+   }
+   if($('#askBlend'))$('#askBlend span').textContent='咨询这款'+type.textContent;
+   fade(image);
+  }
+  fade($('.blendCopy'));
+ }
+ types.forEach((b,i)=>b.onclick=()=>{if(series!==i)choose(i,selected[i])});
+ groups.forEach((g,i)=>[...g.querySelectorAll('button')].forEach((b,j)=>{
+  b.onclick=()=>{choose(i,j);menu.close()};
+ }));
+ $('.blendIndex').onclick=()=>{
+  menu.showModal();
+  const active=groups[series].querySelector('[aria-pressed=true]');
+  active.focus({preventScroll:true});menu.scrollTop=0;
+  if(active.getBoundingClientRect().bottom>menu.getBoundingClientRect().bottom)active.scrollIntoView({block:'nearest'});
+ };
+ $('#blendPrev').onclick=()=>choose(series,selected[series]-1);
+ $('#blendNext').onclick=()=>choose(series,selected[series]+1);
+ $('.blendVisual').onclick=()=>{
+  const large=viewer.querySelector('img');
+  large.src=image.src;large.alt=image.alt;viewer.showModal();
+ };
+
+})();
+</script></body></html>
