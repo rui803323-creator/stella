@@ -180,3 +180,36 @@ footer{border-top:1px solid #c4a06d54;background:linear-gradient(116deg,#1c3251,
 @media(max-width:345px){.projects{grid-template-columns:1fr}.projects button{aspect-ratio:1.35;padding:18px}.projects strong{font-size:1.25rem}.projects button span:not(.photo){min-height:0}}
 
 .herbpick div{text-align:center}.projects{margin-bottom:9%}.caption{margin-bottom:0}
+.gift{margin-top:54px;border-top:1px solid var(--border);padding-top:60px;scroll-margin-top:16px}
+.giftTop{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:32px;gap:18px}.giftTop h3{margin-top:13px;color:#ffe1b7;font-size:clamp(2.1rem,3.4vw,3.5rem)}
+#herbs .giftTop p{color:var(--tint);letter-spacing:.16em}.gifts{display:grid;grid-template-columns:1.55fr 1fr;gap:5%;align-items:center}
+.focusPic{position:relative;display:block;border:1px solid #f1d09d73;border-radius:12px;background:#101e35;width:100%;overflow:hidden;cursor:zoom-in}
+.focusPic img{display:block;width:100%;height:auto;aspect-ratio:1.5;object-fit:contain;transition:transform .5s}.focusPic:hover img{transform:scale(1.015)}
+.focusPic span,#largeGift .close{width:44px;height:44px;display:grid;place-items:center;position:absolute;top:14px;right:14px;color:#ffdda6;border:1px solid #efcb9473;border-radius:50%;background:#101e35dc}
+.giftViews{display:flex;align-items:center;justify-content:center;gap:22px;padding-top:18px}
+.giftViews button{font-size:.93rem;letter-spacing:.05em;color:var(--muted);border-bottom:1px solid transparent;padding-bottom:4px}.giftViews button[aria-pressed=true]{color:var(--tint);border-color:var(--tint)}
+.giftList button{width:100%;display:flex;align-items:center;gap:20px;padding:16px 0;text-align:left;border-bottom:1px solid var(--border)}
+.giftList img{width:29%;aspect-ratio:1.5;object-fit:cover;border-radius:5px;transition:.3s;outline-offset:3px}
+.giftList b{display:block;font:600 clamp(1.14rem,1.6vw,1.7rem)/1.5 var(--cn);letter-spacing:.05em}
+.giftList small{color:var(--muted);font-size:.9rem}
+.giftList button:after{content:"";margin-left:auto;width:9px;height:9px;border:1px solid #e3c3949c;transform:rotate(45deg);margin-right:6px;transition:.3s}
+.giftList button[aria-pressed=true]:after{background:#edc283;box-shadow:0 0 14px #efcd8d77}.giftList button[aria-pressed=true] img{outline:1px solid #efcc97}.giftList button:is(:hover,[aria-pressed=true]) b{color:#ffdb9e}
+#giftInfo{margin:20px 0;font-size:1rem;min-height:4em}.gift .caption{margin:28px auto 60px}#purchase{scroll-margin-top:10px}
+#largeGift{padding:0;max-width:95vw;width:fit-content;max-height:94svh;overflow:visible;border-radius:10px}
+#largeGift img{display:block;max-width:94vw;max-height:86svh;width:auto;height:auto;border-radius:9px}
+#largeGift .close{z-index:2;top:-16px;right:0}
+@media(max-width:880px){
+ .gifts{grid-template-columns:1fr;gap:22px}.giftTop{margin-bottom:22px}.giftTop p{display:none}.gift{margin-top:36px;padding-top:42px}
+ .giftList{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.giftList button{flex-direction:column;gap:10px;padding:0 0 10px;text-align:center;border-bottom:1px solid #b7cdf533}
+ .giftList button[aria-pressed=true]{border-bottom-color:var(--tint)}.giftList img{width:100%}.giftList button:after{display:none}.giftList small{display:none}
+ .giftList b{font-size:1.06rem}.giftOptions .btn{width:100%}
+ #giftInfo{margin:18px 0;min-height:0}.gift .caption{margin:22px auto 42px}
+ .gallery{display:flex;flex-direction:column;justify-content:space-between}.giftViews{padding-top:12px;gap:18px}.giftViews button{font-size:.9rem}.focusPic span{width:36px;height:36px;top:8px;right:8px}
+}
+@media(max-width:380px){.giftList b{font-size:.95rem}}
+
+.giftFoot{height:46px;display:flex;justify-content:center;align-items:center;padding-top:12px}
+.giftViews[hidden],#styleLabel[hidden]{display:none!important}.giftViews{padding-top:0}
+#styleLabel{color:#e9c99c;font-size:.88rem;letter-spacing:.12em}
+.gift .focusPic{padding:0}.giftList button{cursor:pointer}.giftList b{white-space:nowrap}
+@media(max-width:880px){.giftFoot{height:38px;padding-top:8px}#styleLabel{font-size:.8rem}.gifts{gap:14px}}

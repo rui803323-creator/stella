@@ -27,7 +27,7 @@ const scenes=[
 all('[data-job]').forEach((b,i)=>b.onclick=()=>{
  const [title,...texts]=scenes[i];$('#worktitle').textContent=title;
  $('.steps').innerHTML=texts.map((p,k)=>'<b>'+['业务起点','AI 处理','交付与复核'][k]+'</b><p>'+p+'</p>').join('');
- $('#case').hidden=i!==0;$('#work [data-contact]').dataset.contact=title+'咨询';work.showModal();work.scrollTop=0;
+ $('#work [data-contact]').dataset.contact=title+'咨询';work.showModal();work.scrollTop=0;
 });
 all('dialog').forEach(d=>{d.querySelector('.close').onclick=()=>d.close();d.onclick=e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}}});
 
@@ -77,3 +77,28 @@ function mode(){document.body.classList.toggle('still',stopped);motion.setAttrib
 home.addEventListener('pointermove',e=>{tx=e.clientX/w;ty=e.clientY/h},{passive:true});
 motion.onclick=()=>{stopped=!stopped;mode()};window.addEventListener('resize',resize);resize();mode();
 if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;run()}).observe(home);
+
+const gifts=all('.giftList button'),views=all('.giftViews button'),imageBox=$('#boxPhoto'),zoomGift=$('#largeGift');
+
+const giftNames=gifts.map(b=>b.querySelector('b').textContent);
+const descriptions=[$('#giftInfo').textContent,'黄芪、党参、当归、枸杞分罐收纳，配同色手提袋。适合节日走访和商务赠礼。','绛红礼盒配烫金汤盅纹样，汤料独立分装。适合家庭分享、节日探亲或员工福利。'];
+const captions=[imageBox.alt,'东方四宝手提袋和四罐礼盒','家常汤礼绛红手提袋和独立分装'];
+const styleLabel=$('#styleLabel');
+let giftIndex=0;
+function previewGift(detail=false){
+ const b=gifts[giftIndex];
+ const url=detail?views[1].dataset.photo:b.querySelector('img').getAttribute('src');
+ imageBox.src=url;
+ imageBox.alt=detail?'东方四宝开盒细节，黄芪、党参、当归、枸杞':captions[giftIndex];
+ if(!stopped&&imageBox.animate)imageBox.animate([{opacity:.45},{opacity:1}],{duration:340,easing:'ease-out'});
+ views.forEach((v,i)=>v.setAttribute('aria-pressed',i===Number(detail)));
+}
+views.forEach((b,i)=>b.onclick=()=>previewGift(i===1));
+gifts.forEach((b,i)=>b.onclick=()=>{
+ giftIndex=i;gifts.forEach((v,k)=>v.setAttribute('aria-pressed',i===k));
+ $('.giftViews').hidden=i!==1;
+ styleLabel.hidden=i===1;styleLabel.textContent=i===0?'木纹翻盖礼盒 · 三罐装':b.querySelector('small').textContent;
+ previewGift();$('#giftInfo').textContent=descriptions[i];
+
+});
+$('.focusPic').onclick=()=>{const photo=zoomGift.querySelector('img');photo.src=imageBox.src;photo.alt=imageBox.alt;zoomGift.showModal()};
